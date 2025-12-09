@@ -22,3 +22,13 @@ With a focus on innovation, user experience, and data security, Pathway integrat
 Developed by: Amogh, Sashank, Matt, Niruthiya, Ananti, and Sultan
 Course: Software Engineering Project (Fall 2025)
 Guide: Dr. Tushara Sadasivuni
+
+
+
+Clone the repository
+Install dependencies (node.js, pdf-parse, mammoth, multer)
+Create a .env file: SUPABASE_URL=your_url SUPABASE_KEY=your_key OPENAI_API_KEY=your_ai_key PORT=3000 TICKETMASTER_API_KEY=your_api_key
+Start server: node server.js
+Open browser at: http://localhost:3000
+
+Or access the deployed website at https://pathway-project.onrender.com
